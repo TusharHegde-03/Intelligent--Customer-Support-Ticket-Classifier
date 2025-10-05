@@ -1,0 +1,721 @@
+ticket_id,ticket_text,category,priority,created_date,status
+TKT000448,Need to update contact details,Account,High,2025-05-21 11:26:47,Pending
+TKT000033,We can't log into our account,Technical,Medium,2025-03-21 11:26:47,Closed
+TKT000632,"Hello support team, where can i find user documentation?. Looking forward to your response.",General,High,2025-09-22 11:26:47,Pending
+TKT000416,Want to delete my account permanently,Account,Medium,2025-03-21 11:26:47,Closed
+TKT000249,Refund request for cancelled service Please help urgently!,Billing,Medium,2025-02-25 11:26:47,Closed
+TKT000586,"Hello support team, need information about pricing plans. Looking forward to your response.",General,Medium,2025-08-04 11:26:47,Pending
+TKT000461,"Hello support team, account got suspended, please help. Looking forward to your response. Best regards",Account,Low,2025-05-16 11:26:47,Pending
+TKT000130,Quick question: features are not working as expected?,Technical,Medium,2025-07-19 11:26:47,Closed
+TKT000381,"URGENT: Forgot my password, need reset",Account,Low,2025-02-19 11:26:47,Closed
+TKT000377,Need to update my profile information,Account,Low,2025-02-15 11:26:47,Closed
+TKT000314,Invoice is showing wrong amount This is very important. Thanks,Billing,Low,2025-03-20 11:26:47,Closed
+TKT000712,How to export my data?,General,High,2025-06-17 11:26:47,Open
+TKT000627,Where can We find user documentation?,General,Low,2024-11-02 11:26:47,Closed
+TKT000146,URGENT: Cannot access my dashboard,Technical,Medium,2025-04-10 11:26:47,Closed
+TKT000529,Lost access to phone number on account Can you assist me with this? Best regards,Account,Low,2025-02-22 11:26:47,Pending
+TKT000007,My account is not loading properly This is very important. Please help,Technical,High,2024-11-23 11:26:47,Closed
+TKT000034,I can't log into my account Urgent,Technical,Low,2024-10-21 11:26:47,Pending
+TKT000449,Need to update contact details This is very important.,Account,Low,2025-09-14 11:26:47,Closed
+TKT000124,"Hi, features are not working as expected. Thanks",Technical,High,2025-08-05 11:26:47,Open
+TKT000475,"Account got suspended, please help",Account,Medium,2024-11-15 11:26:47,Pending
+TKT000597,Issue: Need information about pricing plans,General,Low,2025-04-18 11:26:47,Closed
+TKT000418,"Hello support team, want to delete my account permanently. Looking forward to your response.",Account,Low,2025-08-17 11:26:47,Closed
+TKT000654,Is there a mobile app available? Can you assist me with this?,General,High,2025-07-24 11:26:47,Pending
+TKT000012,URGENT: My account is not loading properly,Technical,High,2025-03-04 11:26:47,Closed
+TKT000666,How to integrate with third party tools?,General,High,2025-08-29 11:26:47,Closed
+TKT000353,Need receipt for tax purposes This is very important.,Billing,High,2025-01-16 11:26:47,Pending
+TKT000306,Wenvoice is showing wrong amount Thanks,Billing,High,2025-03-01 11:26:47,Closed
+TKT000285,Quick question: upgrade to premium plan?,Billing,Medium,2025-06-22 11:26:47,Closed
+TKT000241,"Hi, refund request for cancelled service. Thanks",Billing,Low,2024-10-16 11:26:47,Closed
+TKT000117,I'm getting a 500 server error This is very important. ASAP,Technical,High,2024-12-03 11:26:47,Closed
+TKT000289,Quick question: upgrade to premium plan?,Billing,Medium,2024-12-11 11:26:47,Open
+TKT000590,Need information about pricing plans ASAP,General,High,2025-08-18 11:26:47,Closed
+TKT000243,Refund request for cancelled service Can you assist me with this?,Billing,Low,2025-04-07 11:26:47,Closed
+TKT000303,Invoice is showing wrong amount Please help urgently!,Billing,Medium,2025-05-07 11:26:47,Open
+TKT000372,"Hello support team, need to update my profile information. Looking forward to your response.",Account,Low,2025-03-31 11:26:47,Closed
+TKT000668,How to integrate with third party tools?,General,Low,2025-01-26 11:26:47,Open
+TKT000136,Features are not working as expected,Technical,Medium,2025-02-11 11:26:47,Open
+TKT000153,Issue: Cannot access my dashboard,Technical,High,2024-12-14 11:26:47,Closed
+TKT000169,Quick question: app keeps freezing on startup?,Technical,High,2025-01-21 11:26:47,Open
+TKT000161,App keeps freezing on startup,Technical,Low,2025-03-03 11:26:47,Closed
+TKT000623,URGENT: Where can I find user documentation?,General,Low,2024-10-13 11:26:47,Open
+TKT000278,"Hi, questions about my monthly bill. Thanks ASAP",Billing,Medium,2025-09-23 11:26:47,Open
+TKT000041,The app crashes when We try to upload files,Technical,Medium,2025-07-22 11:26:47,Pending
+TKT000379,Need to update my profile information Best regards,Account,Low,2025-07-10 11:26:47,Closed
+TKT000251,Refund request for cancelled service,Billing,Medium,2025-03-26 11:26:47,Open
+TKT000531,Lost access to phone number on account This is very important. Best regards,Account,Low,2024-11-16 11:26:47,Closed
+TKT000548,How do I use this feature? Please help urgently!,General,Low,2024-12-19 11:26:47,Open
+TKT000481,Quick question: cannot verify my email address?,Account,Medium,2025-01-21 11:26:47,Open
+TKT000323,URGENT: Auto-renewal turned off but still charged ASAP,Billing,Medium,2025-05-01 11:26:47,Pending
+TKT000478,"Hi, account got suspended, please help. Thanks",Account,Low,2025-02-15 11:26:47,Pending
+TKT000600,Need information about pricing plans Can you assist me with this? Urgent,General,High,2025-05-29 11:26:47,Open
+TKT000300,"Hello support team, upgrade to premium plan. Looking forward to your response.",Billing,Low,2025-04-09 11:26:47,Open
+TKT000194,URGENT: I was charged twice for the same service,Billing,Medium,2025-07-16 11:26:47,Pending
+TKT000085,Website is running very slowly Urgent,Technical,Low,2025-02-14 11:26:47,Pending
+TKT000154,"Hi, cannot access my dashboard. Thanks",Technical,Medium,2025-08-03 11:26:47,Closed
+TKT000301,Issue: Invoice is showing wrong amount,Billing,Low,2025-01-27 11:26:47,Open
+TKT000199,URGENT: I was charged twice for the same service,Billing,Low,2025-04-23 11:26:47,Closed
+TKT000009,My account is not loading properly This is very important.,Technical,High,2025-08-31 11:26:47,Pending
+TKT000656,Is there a mobile app available? Please help urgently!,General,Low,2025-02-03 11:26:47,Closed
+TKT000157,Quick question: cannot access my dashboard?,Technical,Low,2025-06-16 11:26:47,Closed
+TKT000429,Issue: How to change my email address,Account,Low,2025-07-10 11:26:47,Open
+TKT000298,Upgrade to premium plan Best regards,Billing,Low,2024-11-05 11:26:47,Open
+TKT000159,Cannot access my dashboard,Technical,Medium,2024-12-20 11:26:47,Open
+TKT000354,Need receipt for tax purposes,Billing,Low,2025-09-23 11:26:47,Pending
+TKT000691,What security measures do you have? This is very important.,General,High,2025-03-26 11:26:47,Open
+TKT000330,Issue: Auto-renewal turned off but still charged Thanks,Billing,High,2025-07-25 11:26:47,Closed
+TKT000582,Need information about pricing plans,General,High,2025-03-03 11:26:47,Closed
+TKT000334,Auto-renewal turned off but still charged This is very important.,Billing,Low,2024-12-16 11:26:47,Closed
+TKT000347,Need receipt for tax purposes,Billing,High,2025-10-02 11:26:47,Pending
+TKT000599,Need information about pricing plans Can you assist me with this?,General,High,2025-04-15 11:26:47,Open
+TKT000496,Cannot verify my email address Can you assist me with this?,Account,High,2025-01-12 11:26:47,Closed
+TKT000023,I can't log into my account This is very important. ASAP,Technical,High,2025-08-21 11:26:47,Open
+TKT000569,URGENT: What are your business hours? Urgent,General,High,2025-03-31 11:26:47,Closed
+TKT000248,Quick question: refund request for cancelled service?,Billing,Low,2025-07-23 11:26:47,Closed
+TKT000629,URGENT: Where can I find user documentation?,General,Low,2025-07-19 11:26:47,Closed
+TKT000489,Cannot verify my email address This is very important.,Account,Low,2025-01-11 11:26:47,Open
+TKT000069,"Hi, payment processing error occurred. Thanks",Technical,Low,2025-02-27 11:26:47,Open
+TKT000705,How to export my data? This is very important.,General,Low,2025-03-04 11:26:47,Closed
+TKT000689,What security measures do you have?,General,High,2024-12-14 11:26:47,Open
+TKT000437,How to change our email address,Account,Low,2025-03-27 11:26:47,Closed
+TKT000611,"Hi, how to contact customer support?. Thanks",General,Low,2024-12-29 11:26:47,Pending
+TKT000057,The app crashes when I try to upload files This is very important.,Technical,Medium,2024-11-18 11:26:47,Open
+TKT000245,Refund request for cancelled service This is very important. Urgent,Billing,Low,2025-08-27 11:26:47,Open
+TKT000283,Upgrade to premium plan,Billing,Low,2025-03-06 11:26:47,Closed
+TKT000492,Issue: Cannot verify my email address,Account,High,2025-04-14 11:26:47,Open
+TKT000368,"Hi, need to update my profile information. Thanks",Account,Low,2025-09-21 11:26:47,Open
+TKT000297,"Hello support team, upgrade to premium plan. Looking forward to your response.",Billing,Medium,2024-11-27 11:26:47,Closed
+TKT000348,Need receipt for tax purposes This is very important.,Billing,Low,2025-09-30 11:26:47,Closed
+TKT000644,Is there a mobile app available? Please help urgently!,General,Low,2025-02-28 11:26:47,Closed
+TKT000015,My account is not loading properly Thanks,Technical,Medium,2025-05-22 11:26:47,Open
+TKT000126,"Hello support team, features are not working as expected. Looking forward to your response.",Technical,Medium,2025-09-23 11:26:47,Open
+TKT000168,Issue: App keeps freezing on startup,Technical,Low,2025-08-15 11:26:47,Closed
+TKT000003,Quick question: my account is not loading properly?,Technical,Low,2025-01-20 11:26:47,Closed
+TKT000267,Questions about my monthly bill Please help,Billing,Medium,2024-11-01 11:26:47,Closed
+TKT000263,Questions about my monthly bill Please help urgently!,Billing,Medium,2025-04-07 11:26:47,Pending
+TKT000326,Issue: Auto-renewal turned off but still charged,Billing,Low,2024-11-27 11:26:47,Closed
+TKT000687,Quick question: what security measures do you have??,General,Low,2024-10-16 11:26:47,Closed
+TKT000709,Issue: How to export my data?,General,Low,2025-07-16 11:26:47,Closed
+TKT000004,My account is not loading properly ASAP,Technical,Low,2024-11-25 11:26:47,Closed
+TKT000062,"Hello support team, payment processing error occurred. Looking forward to your response.",Technical,High,2024-10-20 11:26:47,Closed
+TKT000016,"Hi, my account is not loading properly. Thanks",Technical,Medium,2024-12-20 11:26:47,Closed
+TKT000092,"Hello support team, website is running very slowly. Looking forward to your response. Best regards",Technical,Low,2025-05-13 11:26:47,Pending
+TKT000080,URGENT: Payment processing error occurred,Technical,Low,2025-07-22 11:26:47,Pending
+TKT000463,"Hi, account got suspended, please help. Thanks",Account,Medium,2025-07-06 11:26:47,Closed
+TKT000464,"Account got suspended, please help Best regards",Account,Medium,2025-08-31 11:26:47,Closed
+TKT000357,Need receipt for tax purposes Please help urgently! ASAP,Billing,Medium,2025-01-12 11:26:47,Pending
+TKT000172,"Hello support team, app keeps freezing on startup. Looking forward to your response.",Technical,High,2025-06-10 11:26:47,Closed
+TKT000231,Need help with payment method update Can you assist me with this? Thanks,Billing,High,2025-01-16 11:26:47,Pending
+TKT000225,Need help with payment method update Urgent,Billing,Low,2025-04-30 11:26:47,Pending
+TKT000148,Cannot access my dashboard Thanks,Technical,Medium,2025-08-28 11:26:47,Closed
+TKT000322,"Hi, auto-renewal turned off but still charged. Thanks Best regards",Billing,Low,2025-01-03 11:26:47,Open
+TKT000317,Invoice is showing wrong amount Please help urgently!,Billing,Low,2024-12-27 11:26:47,Pending
+TKT000677,How to integrate with third party tools? This is very important. Thanks,General,Low,2025-05-21 11:26:47,Open
+TKT000432,How to change my email address Can you assist me with this?,Account,Medium,2025-07-16 11:26:47,Pending
+TKT000209,Quick question: i want to cancel my subscription?,Billing,Low,2025-05-27 11:26:47,Open
+TKT000173,"Hi, app keeps freezing on startup. Thanks",Technical,Medium,2025-07-22 11:26:47,Pending
+TKT000591,Issue: Need information about pricing plans,General,Low,2024-10-13 11:26:47,Closed
+TKT000242,Refund request for cancelled service,Billing,Medium,2025-04-20 11:26:47,Open
+TKT000595,Need information about pricing plans,General,Medium,2025-07-13 11:26:47,Closed
+TKT000386,"Forgot my password, need reset Please help urgently!",Account,Low,2024-10-23 11:26:47,Pending
+TKT000698,URGENT: What security measures do you have?,General,Low,2024-11-17 11:26:47,Closed
+TKT000024,"Hello support team, i can't log into my account. Looking forward to your response.",Technical,High,2025-08-22 11:26:47,Closed
+TKT000204,Issue: I want to cancel my subscription Urgent,Billing,Low,2025-04-24 11:26:47,Closed
+TKT000292,Upgrade to premium plan Can you assist me with this?,Billing,Low,2025-02-18 11:26:47,Open
+TKT000514,Two-factor authentication setup Urgent,Account,High,2025-06-18 11:26:47,Pending
+TKT000520,Two-factor authentication setup Please help urgently!,Account,Medium,2025-01-28 11:26:47,Closed
+TKT000460,Need to update contact details This is very important. Urgent,Account,Medium,2024-12-06 11:26:47,Closed
+TKT000035,URGENT: I can't log into my account Urgent,Technical,High,2025-05-10 11:26:47,Closed
+TKT000100,Website is running very slowly,Technical,Medium,2025-05-14 11:26:47,Closed
+TKT000588,Need information about pricing plans,General,Low,2025-02-12 11:26:47,Closed
+TKT000553,URGENT: How do I use this feature?,General,High,2025-07-14 11:26:47,Pending
+TKT000692,What security measures do you have?,General,Medium,2025-03-12 11:26:47,Pending
+TKT000324,"Hi, auto-renewal turned off but still charged. Thanks",Billing,Low,2025-04-30 11:26:47,Closed
+TKT000274,Questions about my monthly bill,Billing,Low,2025-06-04 11:26:47,Open
+TKT000550,How do I use this feature?,General,Low,2025-07-01 11:26:47,Closed
+TKT000135,URGENT: Features are not working as expected,Technical,Medium,2025-05-12 11:26:47,Open
+TKT000409,Want to delete my account permanently Please help urgently!,Account,Low,2024-12-04 11:26:47,Closed
+TKT000369,Need to update our profile information,Account,Low,2025-08-04 11:26:47,Closed
+TKT000316,"Hi, invoice is showing wrong amount. Thanks Please help",Billing,Medium,2025-06-17 11:26:47,Closed
+TKT000493,Cannot verify my email address This is very important. ASAP,Account,Medium,2024-11-15 11:26:47,Closed
+TKT000716,"Hello support team, how to export my data?. Looking forward to your response.",General,High,2024-11-23 11:26:47,Open
+TKT000134,Issue: Features are not working as expected,Technical,Low,2025-09-22 11:26:47,Closed
+TKT000020,Issue: My account is not loading properly Urgent,Technical,Medium,2025-09-20 11:26:47,Open
+TKT000319,"Hello support team, invoice is showing wrong amount. Looking forward to your response.",Billing,Medium,2024-12-09 11:26:47,Closed
+TKT000620,Quick question: how to contact customer support??,General,Medium,2025-02-06 11:26:47,Closed
+TKT000026,I can't log into my account Can you assist me with this?,Technical,High,2024-10-11 11:26:47,Open
+TKT000574,URGENT: What are your business hours?,General,High,2024-12-02 11:26:47,Open
+TKT000312,URGENT: Invoice is showing wrong amount,Billing,High,2025-07-15 11:26:47,Pending
+TKT000262,Questions about my monthly bill Can you assist me with this?,Billing,Medium,2025-07-18 11:26:47,Closed
+TKT000577,What are your business hours? This is very important.,General,Medium,2025-06-23 11:26:47,Pending
+TKT000398,"Issue: Forgot my password, need reset",Account,High,2024-10-06 11:26:47,Closed
+TKT000027,I can't log into my account Can you assist me with this?,Technical,Medium,2025-02-13 11:26:47,Closed
+TKT000054,The app crashes when I try to upload files Please help urgently!,Technical,High,2025-05-31 11:26:47,Closed
+TKT000257,Refund request for cancelled service Please help urgently!,Billing,Low,2025-09-08 11:26:47,Pending
+TKT000361,URGENT: Need to update my profile information,Account,Low,2025-04-28 11:26:47,Open
+TKT000672,How to integrate with third party tools? Best regards,General,Low,2025-03-17 11:26:47,Pending
+TKT000441,"Hi, need to update contact details. Thanks",Account,Medium,2025-02-20 11:26:47,Open
+TKT000329,Auto-renewal turned off but still charged,Billing,Medium,2025-09-09 11:26:47,Open
+TKT000078,Payment processing error occurred Please help urgently! Please help,Technical,Medium,2024-11-02 11:26:47,Closed
+TKT000081,URGENT: Website is running very slowly,Technical,High,2025-04-24 11:26:47,Open
+TKT000544,"Hello support team, how do i use this feature?. Looking forward to your response.",General,Medium,2025-09-04 11:26:47,Pending
+TKT000141,"Hello support team, cannot access my dashboard. Looking forward to your response.",Technical,Low,2024-11-17 11:26:47,Closed
+TKT000291,Quick question: upgrade to premium plan?,Billing,Medium,2025-02-16 11:26:47,Open
+TKT000165,Issue: App keeps freezing on startup,Technical,Low,2025-05-17 11:26:47,Open
+TKT000017,Issue: My account is not loading properly,Technical,Low,2025-05-23 11:26:47,Pending
+TKT000628,Where can I find user documentation? This is very important.,General,Low,2025-01-07 11:26:47,Closed
+TKT000720,Issue: How to export my data? Urgent,General,Low,2025-05-15 11:26:47,Closed
+TKT000565,URGENT: What are your business hours? Urgent,General,Low,2024-11-26 11:26:47,Pending
+TKT000178,URGENT: App keeps freezing on startup,Technical,Low,2025-03-30 11:26:47,Open
+TKT000079,Issue: Payment processing error occurred,Technical,Low,2025-06-12 11:26:47,Open
+TKT000610,"Hi, how to contact customer support?. Thanks",General,Low,2024-11-15 11:26:47,Open
+TKT000674,URGENT: How to integrate with third party tools? ASAP,General,High,2024-12-26 11:26:47,Closed
+TKT000543,How do I use this feature?,General,Low,2025-01-09 11:26:47,Closed
+TKT000612,URGENT: How to contact customer support?,General,Medium,2025-10-01 11:26:47,Open
+TKT000476,"Account got suspended, please help Please help urgently!",Account,Medium,2024-12-08 11:26:47,Closed
+TKT000593,Need information about pricing plans Please help urgently!,General,Low,2024-11-03 11:26:47,Pending
+TKT000472,"Account got suspended, please help Can you assist me with this?",Account,Medium,2025-09-19 11:26:47,Open
+TKT000022,"Hello support team, i can't log into my account. Looking forward to your response. Best regards",Technical,Medium,2025-09-06 11:26:47,Open
+TKT000552,How do I use this feature? Can you assist me with this?,General,Low,2025-04-26 11:26:47,Closed
+TKT000198,I was charged twice for the same service Please help urgently! Urgent,Billing,High,2025-05-30 11:26:47,Open
+TKT000506,"Hello support team, two-factor authentication setup. Looking forward to your response.",Account,Low,2024-11-18 11:26:47,Closed
+TKT000052,"Hello support team, the app crashes when i try to upload files. Looking forward to your response. Thanks",Technical,Low,2025-05-30 11:26:47,Closed
+TKT000561,URGENT: What are your business hours?,General,Low,2024-11-10 11:26:47,Pending
+TKT000436,"Hi, how to change my email address. Thanks",Account,Medium,2024-10-26 11:26:47,Closed
+TKT000510,Quick question: two-factor authentication setup?,Account,High,2025-01-18 11:26:47,Open
+TKT000336,Auto-renewal turned off but still charged Can you assist me with this?,Billing,High,2024-12-18 11:26:47,Closed
+TKT000351,URGENT: Need receipt for tax purposes,Billing,Low,2025-07-31 11:26:47,Closed
+TKT000498,Cannot verify our email address Please help,Account,Medium,2024-10-20 11:26:47,Open
+TKT000217,URGENT: I want to cancel my subscription,Billing,Low,2025-06-24 11:26:47,Open
+TKT000374,Need to update my profile information Please help urgently!,Account,Medium,2025-02-15 11:26:47,Pending
+TKT000700,"Hi, what security measures do you have?. Thanks Urgent",General,Medium,2025-05-26 11:26:47,Closed
+TKT000407,URGENT: Want to delete my account permanently,Account,High,2025-02-26 11:26:47,Closed
+TKT000419,"Hello support team, want to delete my account permanently. Looking forward to your response.",Account,Medium,2025-06-01 11:26:47,Closed
+TKT000483,Issue: Cannot verify my email address,Account,Low,2024-10-08 11:26:47,Pending
+TKT000123,Features are not working as expected,Technical,Low,2025-04-04 11:26:47,Closed
+TKT000635,"Hi, where can i find user documentation?. Thanks",General,Low,2025-03-13 11:26:47,Closed
+TKT000167,URGENT: App keeps freezing on startup,Technical,Medium,2024-12-16 11:26:47,Closed
+TKT000294,Issue: Upgrade to premium plan Please help,Billing,Low,2024-11-07 11:26:47,Pending
+TKT000240,"Hello support team, need help with payment method update. Looking forward to your response.",Billing,Low,2024-12-08 11:26:47,Closed
+TKT000559,How do I use this feature? This is very important.,General,Low,2024-12-06 11:26:47,Open
+TKT000030,I can't log into my account Please help,Technical,Medium,2025-08-12 11:26:47,Open
+TKT000051,The app crashes when I try to upload files,Technical,Medium,2025-03-31 11:26:47,Pending
+TKT000307,Invoice is showing wrong amount Please help urgently! Please help,Billing,High,2025-02-15 11:26:47,Closed
+TKT000230,Need help with payment method update,Billing,Medium,2024-11-09 11:26:47,Open
+TKT000655,Issue: Is there a mobile app available?,General,Low,2025-04-22 11:26:47,Open
+TKT000649,Wes there a mobile app available? Please help,General,Low,2024-10-18 11:26:47,Closed
+TKT000664,Quick question: how to integrate with third party tools?? Please help,General,Medium,2025-07-06 11:26:47,Closed
+TKT000512,"Hello support team, two-factor authentication setup. Looking forward to your response. Best regards",Account,High,2025-08-29 11:26:47,Pending
+TKT000197,I was charged twice for the same service Can you assist me with this? Urgent,Billing,Low,2025-05-04 11:26:47,Closed
+TKT000579,What are your business hours?,General,Low,2025-03-20 11:26:47,Open
+TKT000545,How do I use this feature? This is very important.,General,Low,2025-08-12 11:26:47,Open
+TKT000411,URGENT: Want to delete my account permanently,Account,Low,2025-02-19 11:26:47,Open
+TKT000445,Issue: Need to update contact details,Account,Medium,2025-01-15 11:26:47,Closed
+TKT000037,I can't log into my account,Technical,Medium,2025-05-07 11:26:47,Closed
+TKT000457,Need to update contact details,Account,High,2024-10-20 11:26:47,Pending
+TKT000275,Questions about our monthly bill,Billing,Medium,2025-08-25 11:26:47,Closed
+TKT000605,How to contact customer support? Can you assist me with this? Please help,General,High,2024-12-31 11:26:47,Pending
+TKT000487,Cannot verify my email address Please help,Account,Low,2025-02-14 11:26:47,Closed
+TKT000602,"Hi, how to contact customer support?. Thanks",General,Medium,2025-03-13 11:26:47,Closed
+TKT000061,Payment processing error occurred,Technical,Low,2025-01-14 11:26:47,Closed
+TKT000203,I want to cancel my subscription Please help urgently! Urgent,Billing,Low,2025-04-07 11:26:47,Closed
+TKT000625,Quick question: where can i find user documentation?? Urgent,General,High,2025-04-21 11:26:47,Pending
+TKT000258,Quick question: refund request for cancelled service?,Billing,High,2024-10-13 11:26:47,Closed
+TKT000414,Want to delete our account permanently,Account,Medium,2024-10-11 11:26:47,Closed
+TKT000719,How to export my data?,General,Low,2025-04-12 11:26:47,Pending
+TKT000528,"Hi, lost access to phone number on account. Thanks",Account,Medium,2025-04-25 11:26:47,Open
+TKT000280,Quick question: questions about my monthly bill?,Billing,Low,2024-12-21 11:26:47,Closed
+TKT000344,Need receipt for tax purposes Please help urgently!,Billing,High,2024-12-23 11:26:47,Closed
+TKT000151,Quick question: cannot access my dashboard?,Technical,Medium,2024-11-23 11:26:47,Open
+TKT000332,Auto-renewal turned off but still charged This is very important.,Billing,Low,2025-04-24 11:26:47,Open
+TKT000259,Refund request for cancelled service,Billing,Low,2025-01-21 11:26:47,Closed
+TKT000526,Lost access to phone number on account This is very important.,Account,Low,2025-03-03 11:26:47,Closed
+TKT000480,"URGENT: Account got suspended, please help",Account,Low,2024-10-28 11:26:47,Open
+TKT000261,Questions about my monthly bill Please help urgently!,Billing,Low,2025-07-25 11:26:47,Open
+TKT000513,"Hello support team, two-factor authentication setup. Looking forward to your response.",Account,Low,2025-01-04 11:26:47,Pending
+TKT000091,Quick question: website is running very slowly? Please help,Technical,High,2025-03-25 11:26:47,Open
+TKT000509,Two-factor authentication setup,Account,Medium,2024-11-14 11:26:47,Open
+TKT000617,URGENT: How to contact customer support?,General,Low,2025-02-08 11:26:47,Closed
+TKT000047,"Hi, the app crashes when i try to upload files. Thanks",Technical,Medium,2025-02-21 11:26:47,Closed
+TKT000108,"Hello support team, i'm getting a 500 server error. Looking forward to your response.",Technical,Low,2024-11-24 11:26:47,Pending
+TKT000435,How to change our email address,Account,Medium,2025-06-29 11:26:47,Pending
+TKT000708,Quick question: how to export my data??,General,Low,2025-02-10 11:26:47,Open
+TKT000417,"Hi, want to delete my account permanently. Thanks",Account,Low,2024-12-07 11:26:47,Open
+TKT000070,Payment processing error occurred,Technical,High,2025-03-15 11:26:47,Open
+TKT000133,Features are not working as expected This is very important.,Technical,Low,2025-01-05 11:26:47,Open
+TKT000122,"Hi, features are not working as expected. Thanks",Technical,Low,2024-11-03 11:26:47,Open
+TKT000121,Features are not working as expected Please help urgently!,Technical,Low,2025-06-01 11:26:47,Closed
+TKT000216,I want to cancel my subscription This is very important. Please help,Billing,Low,2025-07-15 11:26:47,Closed
+TKT000021,"Hi, i can't log into my account. Thanks Thanks",Technical,Low,2025-07-01 11:26:47,Closed
+TKT000290,Upgrade to premium plan Please help urgently! Best regards,Billing,Low,2025-08-25 11:26:47,Open
+TKT000046,"Hi, the app crashes when i try to upload files. Thanks",Technical,Low,2025-04-30 11:26:47,Pending
+TKT000606,How to contact customer support? Can you assist me with this?,General,Medium,2025-05-19 11:26:47,Closed
+TKT000378,Need to update my profile information This is very important.,Account,High,2025-03-19 11:26:47,Open
+TKT000581,"Hello support team, need information about pricing plans. Looking forward to your response.",General,High,2024-10-19 11:26:47,Closed
+TKT000456,Need to update contact details Can you assist me with this?,Account,Low,2025-07-22 11:26:47,Closed
+TKT000311,Invoice is showing wrong amount Can you assist me with this? Thanks,Billing,Low,2025-06-29 11:26:47,Closed
+TKT000384,"Forgot my password, need reset Thanks",Account,High,2025-08-17 11:26:47,Open
+TKT000253,URGENT: Refund request for cancelled service,Billing,Medium,2025-09-28 11:26:47,Open
+TKT000320,Invoice is showing wrong amount This is very important.,Billing,Medium,2025-09-14 11:26:47,Open
+TKT000443,Quick question: need to update contact details? ASAP,Account,Medium,2025-04-24 11:26:47,Open
+TKT000335,Auto-renewal turned off but still charged This is very important.,Billing,Low,2025-07-19 11:26:47,Closed
+TKT000158,URGENT: Cannot access my dashboard,Technical,Medium,2025-05-01 11:26:47,Open
+TKT000066,Payment processing error occurred,Technical,Low,2025-06-09 11:26:47,Closed
+TKT000535,"Hi, lost access to phone number on account. Thanks",Account,High,2025-10-04 11:26:47,Open
+TKT000403,Want to delete my account permanently Can you assist me with this?,Account,Medium,2025-02-24 11:26:47,Closed
+TKT000129,Features are not working as expected Thanks,Technical,Low,2024-10-15 11:26:47,Open
+TKT000183,URGENT: I was charged twice for the same service Best regards,Billing,Low,2025-05-27 11:26:47,Closed
+TKT000176,App keeps freezing on startup,Technical,Medium,2025-05-08 11:26:47,Open
+TKT000087,"Hello support team, website is running very slowly. Looking forward to your response. ASAP",Technical,Low,2025-08-13 11:26:47,Closed
+TKT000694,What security measures do you have?,General,High,2024-10-06 11:26:47,Closed
+TKT000363,Issue: Need to update my profile information Urgent,Account,Medium,2025-08-10 11:26:47,Open
+TKT000162,Quick question: app keeps freezing on startup? ASAP,Technical,Medium,2025-05-28 11:26:47,Open
+TKT000175,"Hi, app keeps freezing on startup. Thanks Thanks",Technical,Low,2025-03-21 11:26:47,Open
+TKT000533,Quick question: lost access to phone number on account?,Account,Medium,2025-02-25 11:26:47,Open
+TKT000631,Where can We find user documentation?,General,High,2024-10-31 11:26:47,Closed
+TKT000714,How to export my data? This is very important.,General,Medium,2024-10-13 11:26:47,Closed
+TKT000163,"Hi, app keeps freezing on startup. Thanks",Technical,Medium,2024-12-10 11:26:47,Closed
+TKT000603,URGENT: How to contact customer support?,General,Medium,2025-07-15 11:26:47,Closed
+TKT000675,How to integrate with third party tools? This is very important. Best regards,General,Low,2025-08-14 11:26:47,Pending
+TKT000195,Quick question: i was charged twice for the same service?,Billing,Low,2025-02-23 11:26:47,Closed
+TKT000005,My account is not loading properly Can you assist me with this? Urgent,Technical,Low,2025-03-31 11:26:47,Closed
+TKT000152,"Hello support team, cannot access my dashboard. Looking forward to your response. Urgent",Technical,Medium,2025-08-04 11:26:47,Closed
+TKT000518,Two-factor authentication setup This is very important.,Account,Low,2024-12-29 11:26:47,Pending
+TKT000010,URGENT: My account is not loading properly ASAP,Technical,Low,2025-08-12 11:26:47,Closed
+TKT000282,"Hi, upgrade to premium plan. Thanks Urgent",Billing,Medium,2025-07-04 11:26:47,Closed
+TKT000613,How to contact customer support? Can you assist me with this?,General,Low,2025-06-11 11:26:47,Closed
+TKT000641,Is there a mobile app available? This is very important. Urgent,General,Medium,2025-01-30 11:26:47,Pending
+TKT000614,"Hello support team, how to contact customer support?. Looking forward to your response.",General,Medium,2025-04-19 11:26:47,Open
+TKT000067,Quick question: payment processing error occurred?,Technical,Medium,2025-03-30 11:26:47,Closed
+TKT000025,Issue: I can't log into my account Thanks,Technical,Low,2025-02-22 11:26:47,Open
+TKT000362,Need to update my profile information Please help urgently!,Account,Low,2025-09-30 11:26:47,Closed
+TKT000142,URGENT: Cannot access my dashboard Thanks,Technical,Low,2025-08-04 11:26:47,Pending
+TKT000704,How to export my data? This is very important.,General,Medium,2024-10-15 11:26:47,Closed
+TKT000454,"Hello support team, need to update contact details. Looking forward to your response. Urgent",Account,High,2024-12-23 11:26:47,Open
+TKT000558,"Hi, how do i use this feature?. Thanks",General,High,2025-06-26 11:26:47,Closed
+TKT000405,URGENT: Want to delete my account permanently,Account,Low,2025-05-04 11:26:47,Closed
+TKT000373,"Hello support team, need to update my profile information. Looking forward to your response.",Account,Low,2024-12-27 11:26:47,Open
+TKT000097,Website is running very slowly Thanks,Technical,Low,2025-05-24 11:26:47,Pending
+TKT000585,Need information about pricing plans Please help urgently!,General,Medium,2025-02-23 11:26:47,Closed
+TKT000402,Issue: Want to delete my account permanently Thanks,Account,Low,2025-06-06 11:26:47,Pending
+TKT000284,Quick question: upgrade to premium plan?,Billing,Low,2024-10-06 11:26:47,Closed
+TKT000578,"Hello support team, what are your business hours?. Looking forward to your response.",General,Medium,2024-11-08 11:26:47,Pending
+TKT000395,"Hi, forgot my password, need reset. Thanks ASAP",Account,Medium,2025-04-17 11:26:47,Closed
+TKT000252,Quick question: refund request for cancelled service? Please help,Billing,High,2025-04-13 11:26:47,Pending
+TKT000186,Quick question: i was charged twice for the same service? Best regards,Billing,Medium,2025-01-29 11:26:47,Closed
+TKT000083,Website is running very slowly Please help urgently! Best regards,Technical,Low,2025-04-05 11:26:47,Closed
+TKT000495,Issue: Cannot verify my email address,Account,Medium,2025-01-20 11:26:47,Closed
+TKT000466,"Hi, account got suspended, please help. Thanks",Account,High,2025-01-03 11:26:47,Pending
+TKT000228,Need help with payment method update,Billing,High,2024-10-26 11:26:47,Closed
+TKT000105,We'm getting a 500 server error,Technical,Medium,2024-12-06 11:26:47,Pending
+TKT000502,Two-factor authentication setup Please help urgently!,Account,Low,2025-07-24 11:26:47,Closed
+TKT000413,Want to delete my account permanently Can you assist me with this?,Account,Medium,2025-03-21 11:26:47,Closed
+TKT000678,"Hi, how to integrate with third party tools?. Thanks",General,Medium,2025-01-17 11:26:47,Closed
+TKT000392,"Hello support team, forgot my password, need reset. Looking forward to your response.",Account,Medium,2025-02-09 11:26:47,Closed
+TKT000421,How to change our email address ASAP,Account,Low,2025-09-04 11:26:47,Pending
+TKT000164,URGENT: App keeps freezing on startup Please help,Technical,Low,2025-05-24 11:26:47,Closed
+TKT000299,"Hello support team, upgrade to premium plan. Looking forward to your response.",Billing,Low,2025-06-08 11:26:47,Open
+TKT000555,How do I use this feature?,General,High,2025-04-13 11:26:47,Open
+TKT000524,URGENT: Lost access to phone number on account,Account,Low,2025-07-27 11:26:47,Open
+TKT000214,Issue: I want to cancel my subscription Please help,Billing,Low,2025-01-12 11:26:47,Closed
+TKT000696,"Hi, what security measures do you have?. Thanks Thanks",General,High,2025-08-18 11:26:47,Open
+TKT000244,Refund request for cancelled service Best regards,Billing,High,2024-11-25 11:26:47,Closed
+TKT000293,Upgrade to premium plan,Billing,Low,2024-12-08 11:26:47,Open
+TKT000119,I'm getting a 500 server error This is very important.,Technical,Medium,2024-12-24 11:26:47,Open
+TKT000682,What security measures do you have?,General,Low,2025-02-01 11:26:47,Open
+TKT000028,We can't log into our account Thanks,Technical,Low,2024-11-21 11:26:47,Pending
+TKT000697,Quick question: what security measures do you have??,General,Low,2025-04-03 11:26:47,Closed
+TKT000147,"Hello support team, cannot access my dashboard. Looking forward to your response. ASAP",Technical,Low,2025-04-20 11:26:47,Pending
+TKT000711,How to export my data? Thanks,General,Low,2025-04-22 11:26:47,Closed
+TKT000690,Issue: What security measures do you have?,General,Low,2024-12-27 11:26:47,Pending
+TKT000673,How to integrate with third party tools? Please help urgently!,General,High,2025-07-13 11:26:47,Closed
+TKT000104,"Hello support team, i'm getting a 500 server error. Looking forward to your response.",Technical,Medium,2025-08-20 11:26:47,Open
+TKT000063,Payment processing error occurred This is very important. Best regards,Technical,High,2025-06-21 11:26:47,Closed
+TKT000115,I'm getting a 500 server error,Technical,Medium,2025-02-25 11:26:47,Closed
+TKT000389,"Quick question: forgot my password, need reset?",Account,Low,2025-06-13 11:26:47,Pending
+TKT000305,Invoice is showing wrong amount,Billing,Low,2024-10-12 11:26:47,Pending
+TKT000352,Need receipt for tax purposes Please help urgently!,Billing,Medium,2024-11-08 11:26:47,Pending
+TKT000370,Need to update our profile information,Account,Medium,2024-11-25 11:26:47,Open
+TKT000233,Need help with payment method update Please help,Billing,Medium,2024-11-01 11:26:47,Closed
+TKT000500,Issue: Cannot verify my email address,Account,High,2025-05-31 11:26:47,Closed
+TKT000491,"Hello support team, cannot verify my email address. Looking forward to your response. Best regards",Account,Low,2024-12-08 11:26:47,Closed
+TKT000554,Quick question: how do i use this feature??,General,Low,2025-04-02 11:26:47,Open
+TKT000102,Issue: I'm getting a 500 server error Please help,Technical,Low,2024-11-23 11:26:47,Closed
+TKT000342,"Hello support team, need receipt for tax purposes. Looking forward to your response. Best regards",Billing,Low,2025-03-19 11:26:47,Closed
+TKT000583,Need information about pricing plans Can you assist me with this?,General,Medium,2025-02-05 11:26:47,Closed
+TKT000341,Need receipt for tax purposes Can you assist me with this?,Billing,Low,2024-11-23 11:26:47,Open
+TKT000440,How to change my email address Can you assist me with this?,Account,Medium,2025-07-31 11:26:47,Open
+TKT000396,"Forgot my password, need reset",Account,Low,2025-09-16 11:26:47,Open
+TKT000423,How to change our email address Urgent,Account,Low,2025-01-08 11:26:47,Open
+TKT000391,"Forgot my password, need reset This is very important.",Account,Low,2025-09-17 11:26:47,Closed
+TKT000103,"Hello support team, i'm getting a 500 server error. Looking forward to your response.",Technical,High,2025-05-13 11:26:47,Open
+TKT000139,"Hello support team, features are not working as expected. Looking forward to your response. ASAP",Technical,High,2024-11-21 11:26:47,Pending
+TKT000551,How do I use this feature? Please help,General,Low,2024-11-14 11:26:47,Pending
+TKT000042,URGENT: The app crashes when I try to upload files,Technical,Medium,2025-02-20 11:26:47,Closed
+TKT000232,Need help with payment method update,Billing,High,2025-06-28 11:26:47,Closed
+TKT000107,I'm getting a 500 server error,Technical,Low,2025-02-08 11:26:47,Open
+TKT000321,Auto-renewal turned off but still charged This is very important.,Billing,Low,2024-12-28 11:26:47,Closed
+TKT000601,How to contact customer support? This is very important.,General,Low,2025-06-10 11:26:47,Open
+TKT000521,Lost access to phone number on account This is very important.,Account,Low,2025-05-13 11:26:47,Closed
+TKT000619,"Hi, how to contact customer support?. Thanks Urgent",General,High,2025-02-19 11:26:47,Pending
+TKT000609,URGENT: How to contact customer support?,General,Low,2025-02-26 11:26:47,Open
+TKT000474,"Hello support team, account got suspended, please help. Looking forward to your response.",Account,Low,2025-01-02 11:26:47,Open
+TKT000140,Quick question: features are not working as expected?,Technical,Low,2025-02-04 11:26:47,Open
+TKT000534,"Hi, lost access to phone number on account. Thanks Please help",Account,High,2024-11-12 11:26:47,Open
+TKT000671,URGENT: How to integrate with third party tools? Thanks,General,Medium,2025-02-05 11:26:47,Closed
+TKT000265,Questions about my monthly bill This is very important. ASAP,Billing,Low,2025-09-26 11:26:47,Open
+TKT000676,How to integrate with third party tools? This is very important. Best regards,General,Low,2025-04-11 11:26:47,Closed
+TKT000596,Need information about pricing plans,General,Medium,2025-07-23 11:26:47,Closed
+TKT000331,Auto-renewal turned off but still charged Best regards,Billing,Low,2025-05-06 11:26:47,Pending
+TKT000702,How to export my data?,General,Medium,2024-11-22 11:26:47,Open
+TKT000044,"Hi, the app crashes when i try to upload files. Thanks",Technical,Low,2025-04-27 11:26:47,Open
+TKT000001,My account is not loading properly This is very important.,Technical,Low,2025-07-25 11:26:47,Closed
+TKT000367,Need to update our profile information,Account,Low,2025-06-11 11:26:47,Closed
+TKT000659,Issue: Is there a mobile app available?,General,Low,2025-08-27 11:26:47,Open
+TKT000137,Features are not working as expected Can you assist me with this?,Technical,High,2024-11-19 11:26:47,Closed
+TKT000546,How do I use this feature? Please help urgently! ASAP,General,Low,2025-08-13 11:26:47,Pending
+TKT000313,Invoice is showing wrong amount This is very important.,Billing,High,2024-10-26 11:26:47,Open
+TKT000382,"Hi, forgot my password, need reset. Thanks",Account,Low,2025-01-17 11:26:47,Closed
+TKT000479,"Account got suspended, please help",Account,Medium,2025-05-26 11:26:47,Closed
+TKT000594,Need information about pricing plans This is very important.,General,High,2024-10-18 11:26:47,Closed
+TKT000202,"Hello support team, i want to cancel my subscription. Looking forward to your response. Best regards",Billing,High,2025-03-29 11:26:47,Closed
+TKT000180,Quick question: app keeps freezing on startup?,Technical,Low,2024-12-24 11:26:47,Closed
+TKT000522,Lost access to phone number on account Urgent,Account,High,2025-01-11 11:26:47,Closed
+TKT000143,Quick question: cannot access my dashboard?,Technical,High,2025-05-25 11:26:47,Open
+TKT000116,I'm getting a 500 server error Best regards,Technical,Medium,2025-07-31 11:26:47,Pending
+TKT000427,How to change my email address Please help urgently!,Account,Medium,2025-05-15 11:26:47,Pending
+TKT000055,The app crashes when I try to upload files Please help urgently!,Technical,High,2024-12-10 11:26:47,Closed
+TKT000547,How do We use this feature?,General,Low,2025-08-07 11:26:47,Closed
+TKT000149,Cannot access my dashboard,Technical,Medium,2024-11-05 11:26:47,Pending
+TKT000658,Issue: Is there a mobile app available?,General,Low,2025-08-23 11:26:47,Closed
+TKT000171,App keeps freezing on startup,Technical,Medium,2025-05-09 11:26:47,Closed
+TKT000410,"Hi, want to delete my account permanently. Thanks Best regards",Account,Medium,2024-11-25 11:26:47,Closed
+TKT000566,What are your business hours?,General,Low,2025-08-13 11:26:47,Closed
+TKT000634,URGENT: Where can I find user documentation?,General,Medium,2025-10-03 11:26:47,Pending
+TKT000549,How do I use this feature? Please help urgently!,General,Low,2025-08-17 11:26:47,Closed
+TKT000221,Issue: Need help with payment method update,Billing,Low,2025-02-20 11:26:47,Pending
+TKT000469,"URGENT: Account got suspended, please help Thanks",Account,Low,2024-12-01 11:26:47,Closed
+TKT000648,"Hi, is there a mobile app available?. Thanks",General,Low,2024-12-19 11:26:47,Closed
+TKT000359,Need receipt for tax purposes,Billing,Low,2025-09-10 11:26:47,Closed
+TKT000286,"Hello support team, upgrade to premium plan. Looking forward to your response.",Billing,Medium,2024-11-04 11:26:47,Pending
+TKT000401,Want to delete my account permanently Please help urgently!,Account,Medium,2025-07-11 11:26:47,Pending
+TKT000210,"Hi, i want to cancel my subscription. Thanks Please help",Billing,Low,2025-06-26 11:26:47,Open
+TKT000473,"Account got suspended, please help ASAP",Account,Medium,2025-08-02 11:26:47,Closed
+TKT000002,My account is not loading properly This is very important.,Technical,Low,2025-07-09 11:26:47,Closed
+TKT000560,"Hi, how do i use this feature?. Thanks",General,Low,2025-09-22 11:26:47,Closed
+TKT000272,Questions about my monthly bill,Billing,Low,2025-06-24 11:26:47,Open
+TKT000670,URGENT: How to integrate with third party tools?,General,Low,2024-10-07 11:26:47,Closed
+TKT000637,Quick question: where can i find user documentation?? Thanks,General,Low,2025-08-13 11:26:47,Closed
+TKT000718,How to export my data? This is very important.,General,High,2025-01-20 11:26:47,Closed
+TKT000269,Questions about our monthly bill,Billing,Low,2025-07-21 11:26:47,Pending
+TKT000455,"Hello support team, need to update contact details. Looking forward to your response. Please help",Account,Low,2025-04-25 11:26:47,Open
+TKT000111,"Hello support team, i'm getting a 500 server error. Looking forward to your response.",Technical,Medium,2025-07-14 11:26:47,Open
+TKT000452,Issue: Need to update contact details Best regards,Account,High,2025-01-13 11:26:47,Pending
+TKT000607,"Hello support team, how to contact customer support?. Looking forward to your response.",General,Medium,2025-06-18 11:26:47,Closed
+TKT000431,How to change my email address Can you assist me with this? Thanks,Account,Low,2025-03-23 11:26:47,Closed
+TKT000174,App keeps freezing on startup This is very important.,Technical,Medium,2025-09-18 11:26:47,Closed
+TKT000279,Questions about my monthly bill Can you assist me with this?,Billing,Low,2025-08-11 11:26:47,Closed
+TKT000109,I'm getting a 500 server error,Technical,Low,2024-11-28 11:26:47,Pending
+TKT000219,Quick question: i want to cancel my subscription?,Billing,Low,2025-08-27 11:26:47,Closed
+TKT000328,Quick question: auto-renewal turned off but still charged?,Billing,Low,2025-05-17 11:26:47,Closed
+TKT000058,"Hi, the app crashes when i try to upload files. Thanks",Technical,Low,2024-11-17 11:26:47,Closed
+TKT000408,Quick question: want to delete my account permanently? Please help,Account,Medium,2025-01-24 11:26:47,Closed
+TKT000273,Questions about my monthly bill This is very important. Please help,Billing,High,2025-06-21 11:26:47,Open
+TKT000640,Where can I find user documentation? Please help urgently! ASAP,General,High,2025-07-13 11:26:47,Closed
+TKT000385,"URGENT: Forgot my password, need reset",Account,Medium,2025-06-08 11:26:47,Open
+TKT000688,What security measures do you have?,General,Low,2025-02-08 11:26:47,Open
+TKT000715,How to export my data?,General,Low,2025-08-03 11:26:47,Open
+TKT000205,I want to cancel my subscription This is very important.,Billing,High,2025-08-11 11:26:47,Closed
+TKT000592,"Hi, need information about pricing plans. Thanks Please help",General,High,2025-01-18 11:26:47,Pending
+TKT000710,How to export my data? Please help urgently!,General,High,2025-05-12 11:26:47,Pending
+TKT000426,URGENT: How to change my email address,Account,Medium,2025-07-27 11:26:47,Pending
+TKT000517,"Hi, two-factor authentication setup. Thanks Best regards",Account,Low,2025-09-14 11:26:47,Pending
+TKT000621,Where can I find user documentation? This is very important.,General,Medium,2025-04-26 11:26:47,Closed
+TKT000572,What are your business hours? Can you assist me with this? Best regards,General,Low,2025-08-11 11:26:47,Closed
+TKT000388,"Forgot my password, need reset Please help urgently! Thanks",Account,High,2025-04-05 11:26:47,Open
+TKT000470,"Hello support team, account got suspended, please help. Looking forward to your response. Urgent",Account,Medium,2025-08-25 11:26:47,Open
+TKT000589,Need information about pricing plans,General,Medium,2025-09-24 11:26:47,Closed
+TKT000630,Where can I find user documentation? Please help urgently!,General,Low,2024-11-24 11:26:47,Closed
+TKT000250,Refund request for cancelled service,Billing,Medium,2025-02-05 11:26:47,Pending
+TKT000213,We want to cancel our subscription,Billing,High,2025-07-08 11:26:47,Closed
+TKT000254,Refund request for cancelled service,Billing,Low,2025-08-08 11:26:47,Open
+TKT000477,"Quick question: account got suspended, please help?",Account,Low,2025-08-19 11:26:47,Open
+TKT000662,Issue: How to integrate with third party tools?,General,Medium,2025-07-03 11:26:47,Pending
+TKT000127,Features are not working as expected Please help urgently! Please help,Technical,Medium,2025-07-24 11:26:47,Open
+TKT000507,URGENT: Two-factor authentication setup,Account,Medium,2025-06-01 11:26:47,Closed
+TKT000308,Quick question: invoice is showing wrong amount?,Billing,High,2025-10-04 11:26:47,Open
+TKT000556,"Hello support team, how do i use this feature?. Looking forward to your response.",General,Low,2025-09-11 11:26:47,Closed
+TKT000325,Auto-renewal turned off but still charged,Billing,High,2024-10-20 11:26:47,Open
+TKT000255,Refund request for cancelled service Please help urgently! Best regards,Billing,High,2025-06-28 11:26:47,Closed
+TKT000349,Quick question: need receipt for tax purposes?,Billing,High,2025-05-09 11:26:47,Open
+TKT000287,Upgrade to premium plan,Billing,High,2025-04-02 11:26:47,Pending
+TKT000679,How to integrate with third party tools?,General,Low,2024-11-26 11:26:47,Open
+TKT000177,App keeps freezing on startup Please help urgently!,Technical,Low,2025-07-13 11:26:47,Closed
+TKT000076,Payment processing error occurred Please help urgently!,Technical,Low,2025-04-09 11:26:47,Pending
+TKT000484,Cannot verify my email address,Account,Low,2025-02-10 11:26:47,Closed
+TKT000615,How to contact customer support? Can you assist me with this? Best regards,General,Medium,2025-04-20 11:26:47,Open
+TKT000387,"Forgot our password, need reset",Account,High,2024-12-21 11:26:47,Closed
+TKT000394,"Forgot my password, need reset Please help urgently! Best regards",Account,Medium,2024-12-26 11:26:47,Pending
+TKT000099,"Hi, website is running very slowly. Thanks",Technical,Medium,2025-02-14 11:26:47,Open
+TKT000527,Lost access to phone number on account Can you assist me with this?,Account,Medium,2025-02-28 11:26:47,Closed
+TKT000206,We want to cancel our subscription Thanks,Billing,Low,2025-02-08 11:26:47,Open
+TKT000006,"Hi, my account is not loading properly. Thanks",Technical,High,2025-05-27 11:26:47,Pending
+TKT000185,I was charged twice for the same service Please help urgently!,Billing,Low,2024-11-26 11:26:47,Open
+TKT000505,Two-factor authentication setup Can you assist me with this? ASAP,Account,Medium,2025-04-21 11:26:47,Closed
+TKT000504,Two-factor authentication setup Can you assist me with this?,Account,Low,2025-08-18 11:26:47,Open
+TKT000542,Quick question: how do i use this feature?? Urgent,General,Low,2025-02-16 11:26:47,Closed
+TKT000200,Issue: I was charged twice for the same service,Billing,Low,2024-10-28 11:26:47,Open
+TKT000482,Cannot verify our email address Thanks,Account,Low,2025-08-05 11:26:47,Closed
+TKT000557,How do I use this feature?,General,High,2025-03-18 11:26:47,Open
+TKT000653,Is there a mobile app available? Can you assist me with this? Thanks,General,Low,2025-07-29 11:26:47,Pending
+TKT000701,URGENT: How to export my data? Urgent,General,High,2025-02-12 11:26:47,Pending
+TKT000536,Quick question: lost access to phone number on account?,Account,High,2025-03-18 11:26:47,Closed
+TKT000246,URGENT: Refund request for cancelled service,Billing,Medium,2025-09-23 11:26:47,Open
+TKT000237,Issue: Need help with payment method update,Billing,Medium,2025-01-17 11:26:47,Closed
+TKT000131,Issue: Features are not working as expected Urgent,Technical,Medium,2025-06-16 11:26:47,Pending
+TKT000412,Want to delete my account permanently,Account,Low,2025-06-11 11:26:47,Open
+TKT000451,"Hello support team, need to update contact details. Looking forward to your response.",Account,Medium,2024-12-28 11:26:47,Pending
+TKT000639,Quick question: where can i find user documentation??,General,Low,2025-09-16 11:26:47,Closed
+TKT000053,Issue: The app crashes when I try to upload files,Technical,Medium,2024-10-10 11:26:47,Open
+TKT000220,I want to cancel my subscription,Billing,Medium,2025-03-09 11:26:47,Closed
+TKT000120,Quick question: i'm getting a 500 server error?,Technical,Medium,2024-10-30 11:26:47,Closed
+TKT000422,How to change my email address Can you assist me with this?,Account,Low,2024-10-06 11:26:47,Open
+TKT000680,How to integrate with third party tools? Can you assist me with this? Best regards,General,Low,2025-04-28 11:26:47,Closed
+TKT000717,How to export my data? Please help urgently!,General,Low,2025-04-01 11:26:47,Closed
+TKT000160,Cannot access our dashboard,Technical,Low,2024-11-09 11:26:47,Closed
+TKT000333,Auto-renewal turned off but still charged This is very important.,Billing,Low,2025-06-19 11:26:47,Pending
+TKT000281,Upgrade to premium plan Please help urgently! Urgent,Billing,Low,2024-10-18 11:26:47,Closed
+TKT000072,"Hello support team, payment processing error occurred. Looking forward to your response.",Technical,Medium,2024-11-14 11:26:47,Pending
+TKT000576,URGENT: What are your business hours?,General,Medium,2025-05-01 11:26:47,Open
+TKT000132,Features are not working as expected Please help urgently!,Technical,Medium,2025-09-20 11:26:47,Open
+TKT000310,Wenvoice is showing wrong amount,Billing,High,2025-07-08 11:26:47,Pending
+TKT000095,"Hi, website is running very slowly. Thanks Please help",Technical,Low,2025-08-08 11:26:47,Closed
+TKT000270,Questions about our monthly bill,Billing,Medium,2025-03-17 11:26:47,Closed
+TKT000346,Need receipt for tax purposes Can you assist me with this? Please help,Billing,Low,2025-06-06 11:26:47,Pending
+TKT000188,Quick question: i was charged twice for the same service?,Billing,High,2025-04-23 11:26:47,Open
+TKT000077,"Hi, payment processing error occurred. Thanks",Technical,Medium,2025-08-23 11:26:47,Open
+TKT000467,"URGENT: Account got suspended, please help",Account,Medium,2025-07-24 11:26:47,Closed
+TKT000390,"URGENT: Forgot my password, need reset Urgent",Account,High,2025-06-05 11:26:47,Pending
+TKT000229,Need help with payment method update Please help urgently! ASAP,Billing,Low,2025-07-25 11:26:47,Pending
+TKT000497,"Hi, cannot verify my email address. Thanks",Account,Medium,2025-09-07 11:26:47,Open
+TKT000337,Auto-renewal turned off but still charged Please help urgently!,Billing,Low,2025-04-21 11:26:47,Closed
+TKT000365,"Hi, need to update my profile information. Thanks ASAP",Account,Medium,2025-01-18 11:26:47,Pending
+TKT000397,"Forgot my password, need reset This is very important.",Account,High,2025-02-18 11:26:47,Open
+TKT000488,"Hello support team, cannot verify my email address. Looking forward to your response. Thanks",Account,Low,2024-12-02 11:26:47,Pending
+TKT000318,Invoice is showing wrong amount Please help urgently!,Billing,Low,2025-05-04 11:26:47,Open
+TKT000224,Quick question: need help with payment method update? Thanks,Billing,Medium,2024-10-11 11:26:47,Closed
+TKT000345,Need receipt for tax purposes,Billing,High,2024-11-06 11:26:47,Closed
+TKT000187,"Hi, i was charged twice for the same service. Thanks",Billing,Medium,2025-01-14 11:26:47,Open
+TKT000196,"Hi, i was charged twice for the same service. Thanks",Billing,Medium,2025-02-10 11:26:47,Closed
+TKT000295,Upgrade to premium plan,Billing,Medium,2025-10-04 11:26:47,Open
+TKT000575,Quick question: what are your business hours??,General,Medium,2025-08-21 11:26:47,Closed
+TKT000400,"Forgot my password, need reset Can you assist me with this?",Account,Medium,2025-02-16 11:26:47,Closed
+TKT000018,My account is not loading properly Please help urgently! Best regards,Technical,Medium,2024-10-10 11:26:47,Open
+TKT000685,What security measures do you have? This is very important. Urgent,General,Low,2025-05-06 11:26:47,Closed
+TKT000227,Need help with payment method update Can you assist me with this?,Billing,Low,2024-12-16 11:26:47,Closed
+TKT000327,Issue: Auto-renewal turned off but still charged,Billing,Low,2025-01-15 11:26:47,Pending
+TKT000444,Quick question: need to update contact details?,Account,Low,2025-02-09 11:26:47,Closed
+TKT000684,"Hi, what security measures do you have?. Thanks Thanks",General,Low,2025-09-24 11:26:47,Open
+TKT000038,Issue: I can't log into my account ASAP,Technical,Low,2025-06-15 11:26:47,Closed
+TKT000428,"Hello support team, how to change my email address. Looking forward to your response. ASAP",Account,Medium,2025-05-16 11:26:47,Closed
+TKT000447,Quick question: need to update contact details?,Account,Medium,2025-06-20 11:26:47,Closed
+TKT000201,I want to cancel my subscription Can you assist me with this? Urgent,Billing,Medium,2025-01-10 11:26:47,Closed
+TKT000082,Website is running very slowly Can you assist me with this?,Technical,Medium,2025-06-28 11:26:47,Closed
+TKT000218,Quick question: i want to cancel my subscription? ASAP,Billing,Low,2025-05-27 11:26:47,Closed
+TKT000040,I can't log into my account Can you assist me with this? Urgent,Technical,Medium,2025-05-27 11:26:47,Pending
+TKT000393,"Forgot our password, need reset",Account,Low,2024-10-22 11:26:47,Open
+TKT000032,We can't log into our account ASAP,Technical,Low,2025-04-04 11:26:47,Open
+TKT000525,"Hi, lost access to phone number on account. Thanks",Account,Low,2024-12-01 11:26:47,Pending
+TKT000503,Issue: Two-factor authentication setup,Account,Low,2024-12-21 11:26:47,Pending
+TKT000271,Questions about my monthly bill Please help urgently!,Billing,Medium,2024-12-20 11:26:47,Pending
+TKT000539,Lost access to phone number on account Please help urgently! Urgent,Account,Medium,2025-09-19 11:26:47,Closed
+TKT000399,"Forgot my password, need reset Urgent",Account,Low,2024-10-08 11:26:47,Closed
+TKT000371,"Hello support team, need to update my profile information. Looking forward to your response. Best regards",Account,High,2025-03-06 11:26:47,Open
+TKT000530,"Hi, lost access to phone number on account. Thanks",Account,Low,2024-11-14 11:26:47,Closed
+TKT000089,"Hi, website is running very slowly. Thanks",Technical,Low,2025-05-12 11:26:47,Pending
+TKT000226,Need help with payment method update Please help urgently! Thanks,Billing,Low,2025-07-24 11:26:47,Open
+TKT000636,"Hi, where can i find user documentation?. Thanks",General,High,2025-04-09 11:26:47,Open
+TKT000618,How to contact customer support? This is very important.,General,High,2024-10-13 11:26:47,Closed
+TKT000106,Issue: I'm getting a 500 server error,Technical,High,2025-09-30 11:26:47,Open
+TKT000624,Where can I find user documentation?,General,Low,2025-07-16 11:26:47,Pending
+TKT000490,Cannot verify my email address,Account,Medium,2025-07-25 11:26:47,Pending
+TKT000247,Refund request for cancelled service,Billing,Low,2024-10-16 11:26:47,Closed
+TKT000065,"Hello support team, payment processing error occurred. Looking forward to your response. Thanks",Technical,Medium,2025-05-29 11:26:47,Open
+TKT000145,Cannot access my dashboard,Technical,Low,2024-12-16 11:26:47,Closed
+TKT000663,Issue: How to integrate with third party tools?,General,Low,2025-04-24 11:26:47,Pending
+TKT000446,"Hi, need to update contact details. Thanks",Account,Low,2025-02-27 11:26:47,Open
+TKT000647,Wes there a mobile app available? Thanks,General,Low,2025-06-19 11:26:47,Closed
+TKT000703,How to export my data? Can you assist me with this?,General,Low,2024-11-25 11:26:47,Closed
+TKT000238,Need help with payment method update Please help urgently!,Billing,Low,2024-11-11 11:26:47,Closed
+TKT000128,Features are not working as expected Can you assist me with this?,Technical,Medium,2025-06-20 11:26:47,Pending
+TKT000424,How to change our email address,Account,High,2025-07-27 11:26:47,Open
+TKT000266,Questions about my monthly bill Can you assist me with this? Best regards,Billing,Low,2024-10-26 11:26:47,Closed
+TKT000486,Quick question: cannot verify my email address? ASAP,Account,Low,2024-12-14 11:26:47,Pending
+TKT000580,Issue: What are your business hours?,General,Low,2024-10-31 11:26:47,Open
+TKT000453,Need to update contact details Please help urgently! ASAP,Account,Low,2024-10-06 11:26:47,Closed
+TKT000190,"Hello support team, i was charged twice for the same service. Looking forward to your response. Best regards",Billing,High,2024-12-24 11:26:47,Closed
+TKT000096,Quick question: website is running very slowly? Thanks,Technical,Medium,2024-10-22 11:26:47,Pending
+TKT000302,Invoice is showing wrong amount Please help urgently!,Billing,High,2025-08-27 11:26:47,Closed
+TKT000011,My account is not loading properly Please help,Technical,Medium,2025-04-26 11:26:47,Closed
+TKT000646,Quick question: is there a mobile app available??,General,High,2024-12-14 11:26:47,Open
+TKT000031,I can't log into my account,Technical,Medium,2025-08-13 11:26:47,Closed
+TKT000667,Quick question: how to integrate with third party tools??,General,Low,2025-08-08 11:26:47,Open
+TKT000376,Need to update my profile information Can you assist me with this? Thanks,Account,High,2025-05-28 11:26:47,Closed
+TKT000693,Issue: What security measures do you have? Thanks,General,Medium,2025-07-24 11:26:47,Closed
+TKT000638,Where can I find user documentation?,General,Low,2024-11-05 11:26:47,Closed
+TKT000338,Auto-renewal turned off but still charged This is very important.,Billing,High,2025-07-29 11:26:47,Closed
+TKT000608,How to contact customer support? This is very important.,General,High,2025-05-26 11:26:47,Pending
+TKT000516,Two-factor authentication setup Urgent,Account,Low,2024-10-16 11:26:47,Open
+TKT000086,Website is running very slowly Can you assist me with this?,Technical,High,2025-08-14 11:26:47,Closed
+TKT000101,Issue: I'm getting a 500 server error,Technical,High,2025-05-02 11:26:47,Closed
+TKT000036,URGENT: I can't log into my account,Technical,Low,2025-08-27 11:26:47,Pending
+TKT000633,"Hi, where can i find user documentation?. Thanks",General,Low,2025-08-23 11:26:47,Pending
+TKT000420,Want to delete my account permanently Please help urgently!,Account,Medium,2025-06-27 11:26:47,Closed
+TKT000049,URGENT: The app crashes when I try to upload files Thanks,Technical,Low,2025-04-16 11:26:47,Pending
+TKT000681,What security measures do you have? This is very important.,General,Medium,2025-07-12 11:26:47,Closed
+TKT000039,I can't log into my account ASAP,Technical,Medium,2025-04-28 11:26:47,Closed
+TKT000060,Issue: The app crashes when I try to upload files,Technical,Low,2025-04-18 11:26:47,Pending
+TKT000568,Issue: What are your business hours? Urgent,General,Low,2025-09-18 11:26:47,Pending
+TKT000652,"Hi, is there a mobile app available?. Thanks",General,Low,2024-12-31 11:26:47,Closed
+TKT000192,I was charged twice for the same service Please help urgently!,Billing,Low,2025-09-15 11:26:47,Closed
+TKT000110,I'm getting a 500 server error,Technical,Medium,2025-01-19 11:26:47,Closed
+TKT000360,Need receipt for tax purposes Please help urgently! Please help,Billing,Medium,2025-07-18 11:26:47,Pending
+TKT000056,The app crashes when I try to upload files This is very important. Please help,Technical,High,2025-09-22 11:26:47,Open
+TKT000236,Quick question: need help with payment method update? ASAP,Billing,Low,2025-03-24 11:26:47,Pending
+TKT000626,Where can I find user documentation? Can you assist me with this? Urgent,General,Low,2025-07-24 11:26:47,Closed
+TKT000584,Need information about pricing plans Please help urgently! ASAP,General,Low,2025-01-30 11:26:47,Open
+TKT000084,Website is running very slowly Can you assist me with this? Thanks,Technical,Medium,2025-07-13 11:26:47,Pending
+TKT000485,Cannot verify my email address,Account,Low,2024-12-07 11:26:47,Open
+TKT000564,What are your business hours?,General,Low,2024-11-29 11:26:47,Open
+TKT000358,Need receipt for tax purposes Can you assist me with this?,Billing,Low,2025-07-02 11:26:47,Closed
+TKT000050,"Hello support team, the app crashes when i try to upload files. Looking forward to your response.",Technical,Medium,2025-08-29 11:26:47,Pending
+TKT000604,How to contact customer support? Please help urgently!,General,High,2025-06-11 11:26:47,Open
+TKT000570,What are your business hours?,General,Medium,2025-04-13 11:26:47,Open
+TKT000364,Need to update my profile information This is very important. Urgent,Account,Low,2025-05-02 11:26:47,Closed
+TKT000071,Issue: Payment processing error occurred,Technical,Low,2024-12-20 11:26:47,Closed
+TKT000098,"Hello support team, website is running very slowly. Looking forward to your response. Best regards",Technical,High,2025-02-18 11:26:47,Open
+TKT000523,Lost access to phone number on account Urgent,Account,Medium,2025-09-30 11:26:47,Closed
+TKT000494,URGENT: Cannot verify my email address,Account,Low,2025-07-13 11:26:47,Pending
+TKT000350,Need receipt for tax purposes Thanks,Billing,Medium,2025-08-28 11:26:47,Open
+TKT000657,Is there a mobile app available? Can you assist me with this?,General,Low,2025-07-04 11:26:47,Closed
+TKT000268,Questions about our monthly bill Best regards,Billing,Medium,2025-06-25 11:26:47,Pending
+TKT000309,"Hello support team, invoice is showing wrong amount. Looking forward to your response.",Billing,Medium,2025-02-27 11:26:47,Open
+TKT000380,Quick question: need to update my profile information? Urgent,Account,Medium,2025-05-06 11:26:47,Open
+TKT000686,What security measures do you have? Can you assist me with this?,General,Low,2025-09-16 11:26:47,Closed
+TKT000366,Need to update my profile information ASAP,Account,Low,2024-12-01 11:26:47,Closed
+TKT000643,Issue: Is there a mobile app available? Please help,General,Low,2024-11-21 11:26:47,Closed
+TKT000264,Issue: Questions about my monthly bill,Billing,Medium,2025-05-05 11:26:47,Open
+TKT000223,URGENT: Need help with payment method update Thanks,Billing,Low,2025-02-02 11:26:47,Closed
+TKT000465,"URGENT: Account got suspended, please help Please help",Account,High,2025-05-08 11:26:47,Pending
+TKT000234,Quick question: need help with payment method update?,Billing,Low,2025-01-09 11:26:47,Open
+TKT000212,Quick question: i want to cancel my subscription?,Billing,Medium,2025-07-16 11:26:47,Closed
+TKT000179,App keeps freezing on startup This is very important.,Technical,Low,2025-03-04 11:26:47,Closed
+TKT000073,URGENT: Payment processing error occurred,Technical,Medium,2025-07-01 11:26:47,Pending
+TKT000660,Is there a mobile app available? This is very important. ASAP,General,Low,2025-08-03 11:26:47,Closed
+TKT000256,Refund request for cancelled service This is very important.,Billing,High,2025-07-22 11:26:47,Open
+TKT000088,Website is running very slowly Can you assist me with this? Best regards,Technical,Low,2025-02-24 11:26:47,Open
+TKT000215,I want to cancel my subscription Best regards,Billing,Low,2025-01-08 11:26:47,Open
+TKT000181,Quick question: i was charged twice for the same service?,Billing,Low,2025-04-13 11:26:47,Closed
+TKT000669,How to integrate with third party tools? Please help urgently!,General,Low,2025-05-19 11:26:47,Closed
+TKT000239,Issue: Need help with payment method update,Billing,High,2025-04-12 11:26:47,Closed
+TKT000045,"Hello support team, the app crashes when i try to upload files. Looking forward to your response. Urgent",Technical,Medium,2025-09-02 11:26:47,Closed
+TKT000519,Two-factor authentication setup Please help urgently!,Account,Low,2025-01-05 11:26:47,Closed
+TKT000144,Cannot access our dashboard,Technical,Low,2025-09-15 11:26:47,Open
+TKT000439,How to change our email address Best regards,Account,Medium,2025-06-11 11:26:47,Pending
+TKT000340,Auto-renewal turned off but still charged,Billing,Low,2024-10-17 11:26:47,Open
+TKT000642,Quick question: is there a mobile app available?? Please help,General,High,2025-03-01 11:26:47,Closed
+TKT000029,URGENT: I can't log into my account Please help,Technical,Medium,2025-06-26 11:26:47,Open
+TKT000008,Issue: My account is not loading properly,Technical,Low,2024-10-30 11:26:47,Open
+TKT000150,Cannot access my dashboard Can you assist me with this? Urgent,Technical,Low,2024-12-13 11:26:47,Closed
+TKT000587,Need information about pricing plans Please help urgently!,General,Low,2025-02-24 11:26:47,Open
+TKT000538,URGENT: Lost access to phone number on account,Account,Low,2024-10-15 11:26:47,Closed
+TKT000438,How to change my email address Best regards,Account,Low,2025-07-29 11:26:47,Closed
+TKT000013,Quick question: my account is not loading properly?,Technical,Medium,2025-08-13 11:26:47,Closed
+TKT000094,Website is running very slowly,Technical,Low,2025-09-16 11:26:47,Open
+TKT000090,Website is running very slowly Can you assist me with this?,Technical,Medium,2025-01-25 11:26:47,Pending
+TKT000184,Issue: I was charged twice for the same service,Billing,Medium,2025-07-10 11:26:47,Pending
+TKT000156,"Hi, cannot access my dashboard. Thanks",Technical,Low,2025-07-30 11:26:47,Closed
+TKT000713,URGENT: How to export my data?,General,Low,2025-03-12 11:26:47,Closed
+TKT000222,Need help with payment method update This is very important. Please help,Billing,High,2025-02-20 11:26:47,Open
+TKT000532,Issue: Lost access to phone number on account,Account,Medium,2025-03-15 11:26:47,Pending
+TKT000118,"Hi, i'm getting a 500 server error. Thanks",Technical,Low,2025-04-22 11:26:47,Closed
+TKT000296,Upgrade to premium plan Thanks,Billing,Medium,2025-04-13 11:26:47,Closed
+TKT000706,"Hello support team, how to export my data?. Looking forward to your response.",General,High,2025-02-02 11:26:47,Closed
+TKT000043,The app crashes when I try to upload files Can you assist me with this?,Technical,Low,2024-11-01 11:26:47,Closed
+TKT000059,The app crashes when We try to upload files,Technical,Low,2025-03-29 11:26:47,Open
+TKT000375,URGENT: Need to update my profile information,Account,Low,2025-08-24 11:26:47,Pending
+TKT000112,I'm getting a 500 server error Can you assist me with this? Urgent,Technical,Low,2025-01-18 11:26:47,Open
+TKT000650,Is there a mobile app available? Can you assist me with this?,General,Low,2025-01-20 11:26:47,Pending
+TKT000404,Quick question: want to delete my account permanently?,Account,Low,2025-06-16 11:26:47,Closed
+TKT000434,How to change my email address Please help urgently! Please help,Account,Low,2024-10-29 11:26:47,Open
+TKT000430,Quick question: how to change my email address?,Account,Low,2024-10-29 11:26:47,Closed
+TKT000093,Website is running very slowly Can you assist me with this?,Technical,Low,2025-01-26 11:26:47,Open
+TKT000406,"Hello support team, want to delete my account permanently. Looking forward to your response. Best regards",Account,Low,2025-01-18 11:26:47,Open
+TKT000616,How to contact customer support? ASAP,General,Low,2025-04-09 11:26:47,Open
+TKT000193,We was charged twice for the same service,Billing,Low,2025-08-13 11:26:47,Open
+TKT000260,Refund request for cancelled service Best regards,Billing,Low,2024-12-28 11:26:47,Closed
+TKT000064,Payment processing error occurred,Technical,Low,2025-08-08 11:26:47,Open
+TKT000458,"Hi, need to update contact details. Thanks Best regards",Account,Medium,2025-07-31 11:26:47,Closed
+TKT000182,We was charged twice for the same service,Billing,Low,2025-04-22 11:26:47,Closed
+TKT000511,Two-factor authentication setup,Account,Low,2025-08-15 11:26:47,Open
+TKT000571,Issue: What are your business hours?,General,Medium,2025-04-18 11:26:47,Closed
+TKT000425,URGENT: How to change my email address ASAP,Account,Medium,2024-10-07 11:26:47,Open
+TKT000343,Need receipt for tax purposes Please help,Billing,Low,2024-11-13 11:26:47,Open
+TKT000645,Is there a mobile app available? This is very important. Please help,General,Medium,2024-12-18 11:26:47,Open
+TKT000277,Questions about my monthly bill This is very important.,Billing,Medium,2024-11-25 11:26:47,Closed
+TKT000075,Payment processing error occurred,Technical,Medium,2024-10-30 11:26:47,Closed
+TKT000471,"URGENT: Account got suspended, please help",Account,High,2025-06-02 11:26:47,Closed
+TKT000567,"Hello support team, what are your business hours?. Looking forward to your response.",General,High,2024-11-02 11:26:47,Open
+TKT000155,Cannot access my dashboard Can you assist me with this?,Technical,Low,2024-11-30 11:26:47,Pending
+TKT000189,I was charged twice for the same service This is very important.,Billing,Low,2025-01-15 11:26:47,Closed
+TKT000288,"Hi, upgrade to premium plan. Thanks",Billing,Medium,2025-02-22 11:26:47,Open
+TKT000014,My account is not loading properly Can you assist me with this? ASAP,Technical,Low,2025-05-01 11:26:47,Pending
+TKT000468,"Account got suspended, please help This is very important.",Account,Medium,2025-06-07 11:26:47,Closed
+TKT000170,"Hello support team, app keeps freezing on startup. Looking forward to your response. ASAP",Technical,Low,2024-11-26 11:26:47,Closed
+TKT000113,I'm getting a 500 server error,Technical,Low,2025-07-02 11:26:47,Open
+TKT000562,What are your business hours?,General,Low,2025-06-18 11:26:47,Closed
+TKT000661,"Hello support team, how to integrate with third party tools?. Looking forward to your response. Please help",General,Low,2025-08-05 11:26:47,Closed
+TKT000563,What are your business hours? Please help urgently!,General,High,2024-12-17 11:26:47,Closed
+TKT000315,"Hi, invoice is showing wrong amount. Thanks",Billing,Low,2024-12-04 11:26:47,Closed
+TKT000191,I was charged twice for the same service Please help urgently!,Billing,Medium,2025-09-24 11:26:47,Open
+TKT000540,Lost access to phone number on account,Account,Medium,2025-05-14 11:26:47,Closed
+TKT000622,Where can I find user documentation? Can you assist me with this? Please help,General,Low,2025-01-05 11:26:47,Closed
+TKT000651,Is there a mobile app available? Thanks,General,Low,2025-07-18 11:26:47,Open
+TKT000211,I want to cancel my subscription Please help,Billing,Medium,2024-12-06 11:26:47,Open
+TKT000048,The app crashes when I try to upload files,Technical,Low,2024-11-22 11:26:47,Closed
+TKT000276,Quick question: questions about my monthly bill?,Billing,Medium,2025-07-13 11:26:47,Closed
+TKT000665,"Hi, how to integrate with third party tools?. Thanks",General,Low,2025-06-20 11:26:47,Closed
+TKT000707,Issue: How to export my data?,General,Low,2025-01-11 11:26:47,Open
+TKT000074,"Hello support team, payment processing error occurred. Looking forward to your response.",Technical,Medium,2024-11-03 11:26:47,Closed
+TKT000450,Need to update contact details Please help urgently! Please help,Account,Low,2025-01-31 11:26:47,Open
+TKT000683,What security measures do you have?,General,Medium,2025-06-05 11:26:47,Closed
+TKT000019,"Hi, my account is not loading properly. Thanks",Technical,Low,2025-05-27 11:26:47,Closed
+TKT000383,"Forgot our password, need reset",Account,Low,2025-08-28 11:26:47,Open
+TKT000541,How do I use this feature? Please help urgently! Best regards,General,Medium,2024-12-19 11:26:47,Open
+TKT000573,URGENT: What are your business hours?,General,Medium,2025-03-11 11:26:47,Open
+TKT000068,"Hello support team, payment processing error occurred. Looking forward to your response.",Technical,Low,2025-07-21 11:26:47,Closed
+TKT000537,URGENT: Lost access to phone number on account,Account,Low,2025-09-12 11:26:47,Closed
+TKT000339,Issue: Auto-renewal turned off but still charged,Billing,Medium,2025-08-30 11:26:47,Open
+TKT000138,Quick question: features are not working as expected?,Technical,Low,2024-12-20 11:26:47,Open
+TKT000125,"Hi, features are not working as expected. Thanks",Technical,Low,2025-04-18 11:26:47,Open
+TKT000208,"Hello support team, i want to cancel my subscription. Looking forward to your response.",Billing,Low,2025-05-29 11:26:47,Closed
+TKT000515,Two-factor authentication setup,Account,Low,2024-12-04 11:26:47,Closed
+TKT000355,Issue: Need receipt for tax purposes,Billing,Medium,2025-04-30 11:26:47,Pending
+TKT000442,URGENT: Need to update contact details,Account,Low,2025-03-22 11:26:47,Pending
+TKT000235,Need help with payment method update Can you assist me with this?,Billing,Medium,2025-06-29 11:26:47,Closed
+TKT000207,"Hi, i want to cancel my subscription. Thanks",Billing,High,2025-03-18 11:26:47,Closed
+TKT000695,What security measures do you have? Can you assist me with this?,General,Medium,2025-05-11 11:26:47,Pending
+TKT000356,Need receipt for tax purposes ASAP,Billing,High,2025-04-25 11:26:47,Open
+TKT000433,How to change my email address Please help urgently!,Account,Medium,2025-07-11 11:26:47,Closed
+TKT000114,Issue: I'm getting a 500 server error,Technical,Low,2025-01-19 11:26:47,Closed
+TKT000462,"Account got suspended, please help",Account,Medium,2024-11-06 11:26:47,Pending
+TKT000415,"Hello support team, want to delete my account permanently. Looking forward to your response. Best regards",Account,High,2025-01-19 11:26:47,Open
+TKT000166,App keeps freezing on startup Please help urgently!,Technical,Low,2024-11-23 11:26:47,Closed
+TKT000598,Need information about pricing plans Please help urgently!,General,High,2024-12-31 11:26:47,Closed
+TKT000501,Two-factor authentication setup This is very important.,Account,Low,2025-01-01 11:26:47,Closed
+TKT000304,URGENT: Invoice is showing wrong amount,Billing,Low,2025-09-27 11:26:47,Pending
+TKT000508,Two-factor authentication setup,Account,Medium,2025-04-12 11:26:47,Open
+TKT000499,Cannot verify my email address,Account,Medium,2025-02-12 11:26:47,Closed
+TKT000699,What security measures do you have?,General,High,2025-06-04 11:26:47,Open
+TKT000459,Quick question: need to update contact details? Thanks,Account,Medium,2025-10-04 11:26:47,Pending
